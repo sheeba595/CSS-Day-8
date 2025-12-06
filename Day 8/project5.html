@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Table Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #333;
+        }
+
+         .pricing-table {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;  
+        }
+
+         .plan {
+            background-color: white;
+            flex: 1 1 220px;  
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+         .plan.pro {
+            flex-grow: 1.2;  
+            background: linear-gradient(135deg, #4b79a1, #283e51);
+            color: white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .plan h2 {
+            margin-bottom: 15px;
+        }
+
+        .plan .price {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .plan ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .plan ul li {
+            margin: 10px 0;
+        }
+
+        .plan button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .plan.basic button,
+        .plan.premium button {
+            background-color: #283e51;
+            color: white;
+        }
+
+        .plan.pro button {
+            background-color: white;
+            color: #283e51;
+            font-weight: bold;
+        }
+
+         .plan:hover {
+            transform: scale(1.05);
+        }
+
+         @media (max-width: 900px) {
+            .plan {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Pricing Plans</h1>
+
+    <div class="pricing-table">
+         <div class="plan basic">
+            <h2>Basic</h2>
+            <div class="price">$10/mo</div>
+            <ul>
+                <li>5 Projects</li>
+                <li>Email Support</li>
+                <li>Basic Analytics</li>
+            </ul>
+            <button>Select</button>
+        </div>
+
+         <div class="plan pro">
+            <h2>Pro</h2>
+            <div class="price">$25/mo</div>
+            <ul>
+                <li>15 Projects</li>
+                <li>Priority Support</li>
+                <li>Advanced Analytics</li>
+            </ul>
+            <button>Select</button>
+        </div>
+
+         <div class="plan premium">
+            <h2>Premium</h2>
+            <div class="price">$50/mo</div>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>24/7 Support</li>
+                <li>Full Analytics</li>
+            </ul>
+            <button>Select</button>
+        </div>
+    </div>
+
+</body>
+</html>

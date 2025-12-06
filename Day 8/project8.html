@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter Signup Banner</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            padding: 40px;
+        }
+
+         .newsletter-section {
+            display: flex;
+            justify-content: center;
+        }
+
+        .newsletter-banner {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: linear-gradient(135deg, #4b79a1, #283e51);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 12px;
+            max-width: 800px;
+            width: 100%;
+            flex-wrap: wrap; 
+        }
+
+        .newsletter-banner h2 {
+            flex: 1 1 200px;
+            font-size: 24px;
+        }
+
+        .newsletter-input {
+            flex: 2 1 300px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .newsletter-input input {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+        }
+
+        .newsletter-input button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            background-color: #ffd700;
+            color: #283e51;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .newsletter-input button:hover {
+            background-color: #ffc107;
+        }
+
+         @media (max-width: 700px) {
+            .newsletter-banner {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .newsletter-input {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .newsletter-input input, .newsletter-input button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="newsletter-section">
+        <div class="newsletter-banner">
+            <h2>Subscribe to our Newsletter</h2>
+            <div class="newsletter-input">
+                <input type="email" placeholder="Enter your email">
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
